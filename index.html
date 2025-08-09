@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VoxNexus - Communication Skill Builder</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <h1>VoxNexus</h1>
+      <p>Empowering students to speak with confidence</p>
+    </header>
+
+    <!-- MAIN CONTAINER -->
+    <main class="container">
+      <!-- SPEECH PRACTICE CARD -->
+      <div class="card speech-practice">
+        <h2>Speech Practice</h2>
+        <p>
+          Click the mic to start speaking and get feedback on your
+          pronunciation.
+        </p>
+        <form class="speech-form">
+          <button type="button" class="btn start-practice">
+            🎤 Start Practice
+          </button>
+        </form>
+        <p id="speech-status" style="color: gray; font-size: 0.9rem">
+          Waiting to start...
+        </p>
+        <small style="color: #666; display: block; margin-top: 6px">
+          * Works best in Google Chrome over HTTPS or localhost.<br />
+          * Please allow microphone access when prompted.
+        </small>
+      </div>
+
+      <!-- WORD OF THE DAY -->
+      <div class="card word-day">
+        <h2>Word of the Day</h2>
+        <p id="word">Loading...</p>
+        <form class="word-form">
+          <button type="button" class="btn refresh-word">Refresh</button>
+        </form>
+      </div>
+
+      <!-- INTERVIEW SIMULATOR -->
+      <div class="card interview-simulator">
+        <h2>Interview Simulator</h2>
+        <p>Answer common interview questions in a timed setup.</p>
+        <form class="simulator-form">
+          <button type="button" class="btn start-simulation">
+            Start Simulation
+          </button>
+        </form>
+      </div>
+
+      <!-- PROGRESS TRACKER -->
+      <div class="card progress-tracker">
+        <h2>Progress Tracker</h2>
+        <p>View your speaking accuracy and improvement over time.</p>
+        <form class="report-form">
+          <button type="button" class="btn view-report">View Report</button>
+        </form>
+      </div>
+
+      <!-- RESOURCE HUB -->
+      <div class="card resource-hub">
+        <h2>Resource Hub</h2>
+        <ul>
+          <li>
+            <a
+              href="https://www.youtube.com/results?search_query=placement+interview+tips"
+              target="_blank"
+              >Interview Tips Videos</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://www.indeed.com/career-advice/interviewing"
+              target="_blank"
+              >Interview Advice Articles</a
+            >
+          </li>
+        </ul>
+      </div>
+
+      <!-- FEEDBACK FORM -->
+      <div class="card feedback">
+        <h2>Feedback</h2>
+        <p>Submit your recordings and get feedback from mentors.</p>
+        <form class="feedback-form">
+          <label for="recording-link">Recording URL:</label>
+          <input
+            type="url"
+            id="recording-link"
+            name="recording-link"
+            placeholder="Paste your recording URL here"
+            required
+          />
+          <br />
+          <label for="comments">Comments:</label>
+          <textarea
+            id="comments"
+            name="comments"
+            rows="4"
+            placeholder="Add any notes or questions..."
+          ></textarea>
+          <br />
+          <button type="submit" class="btn submit-recording">
+            Submit Recording
+          </button>
+        </form>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <p>&copy; 2025 Vox Nexus. Built for aspiring professionals.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
